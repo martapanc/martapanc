@@ -1,4 +1,4 @@
-### Hi, I'm Marta 👋
+## Hi, I'm Marta 👋
 
 Full-stack engineer with 8+ years of experience building SaaS and high-traffic web apps, mostly in TypeScript (React, Next.js, Node.js) and Java (Spring Boot). Working fully remotely since 2020.
 
