@@ -1,82 +1,31 @@
-<p align="center">
-    <img align="center" src="https://github.com/martapanc/martapanc/raw/master/pics/hello_world_terminal.gif" height="180">
-</p>
+### Hi, I'm Marta 👋
 
-<h3 align="center">👋 I'm Marta, and I build software for work and for fun.</h3>
+Full-stack engineer with 8+ years of experience building SaaS and high-traffic web apps, mostly in TypeScript (React, Next.js, Node.js) and Java (Spring Boot). Working fully remotely since 2020.
 
-<br/>
+Previously at Appetize.io, Resourcify, BJSS and Booking.com. Now building custom software for small businesses.
 
-<a href="https://martacodes.it/" target="_blank"><img src="https://img.shields.io/badge/Website-martacodes.it-blue?style=for-the-badge&logoColor=white" alt="martacodes.it" /></a>&nbsp;
-<a href="https://things.martacodes.it/blog/" target="_blank"><img src="https://img.shields.io/badge/Blog-003AA0?style=for-the-badge&logoColor=white" alt="Blog" /></a>&nbsp;
-<a href="https://links.martacodes.it/" target="_blank"><img src="https://img.shields.io/badge/Links-5555BB?style=for-the-badge&logoColor=white" alt="links.martacodes.it" /></a>&nbsp;
-![](https://komarev.com/ghpvc/?username=martapanc&style=for-the-badge)
+<a href="https://martacodes.it"><img src="https://img.shields.io/badge/Website-1651C0?style=for-the-badge" alt="Website" /></a>
+<a href="https://things.martacodes.it/blog/"><img src="https://img.shields.io/badge/Blog-1651C0?style=for-the-badge" alt="Blog" /></a>
+<a href="https://linkedin.com/in/martapancaldi"><img src="https://img.shields.io/badge/LinkedIn-5555BB?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://links.martacodes.it"><img src="https://img.shields.io/badge/All%20links-5555BB?style=for-the-badge" alt="All links" /></a>
 
-<a href="https://linkedin.com/in/martapancaldi" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/linkedin.png?raw=true" alt="LinkedIn" height="30" width="30" /></a>
-<a href="https://www.instagram.com/pancakemarta/" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/instagram.png?raw=true" alt="Instagram" height="30" width="30" /></a>
-<a href="https://medium.com/@marta.panc/" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/medium.png?raw=true" alt="Medium" height="30" width="30" /></a>
-<a href="https://www.youtube.com/@pancakemarta" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/youtube.png?raw=true" alt="YouTube" height="30" width="30" /></a>
-<a href="https://steamcommunity.com/id/martap/" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/steam.png?raw=true" alt="Steam" height="30" width="30" /></a>
-<a href="https://www.goodreads.com/topolinamarta/" target="blank"><img align="center" src="https://github.com/martapanc/martapanc/blob/master/icons/goodreads.png?raw=true" alt="Goodreads" height="30" width="30" /></a>
+📫 marta_panc AT me.com
 
-<br/>
+### Things I've built
 
-*   🎄   I completed the [**Advent of Code 2015-2025**](https://github.com/martapanc/Advent-of-Code) challenges and joined the 524-star club! 🤩
-    <br/> 
+- **[conju.gat](https://github.com/martapanc/conju.gat)**: learn Catalan verbs by pattern, with 8,500+ verbs checked against a dictionary. [Try it](https://conjugat.martacodes.it/)
+- **[LinkedIn Job Filter](https://github.com/martapanc/Linkedin-job-filter)**: Chrome extension that flags "remote" jobs that aren't, using Gemini or a local model
+- **[Práctica for iOS](https://github.com/martapanc/practica-ios)**: SwiftUI flashcards for iPhone and Apple Watch with spaced repetition
+- **[Language Transfer Companion](https://github.com/martapanc/language-transfer-companion)**: topic lists and flashcards for the free audio courses. [Try it](https://language-transfer-companion.martacodes.it/)
+- **[Italian Fiscal Code](https://github.com/martapanc/ItalianFiscalCodeCalculatorApp)**: Android app with 100,000+ downloads
+- **[Advent of Code](https://github.com/martapanc/Advent-of-Code)**: all 524 stars from 2015 to 2025 ⭐
 
-*   🌱   I’m currently learning **Swift for iOS development**.
-    <br/>
-*   🌐   Languages I speak: <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/gb.svg" alt="gb" width="35" height="20"/><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/it.svg" alt="it" width="35" height="20"/><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/de.svg" alt="de" width="35" height="20"/><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/fr.svg" alt="fr" width="35" height="20"/><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" alt="es" width="35" height="20"/> 
-    <br/>
-*   👨‍💻   Explore my projects at [martacodes.it](https://martacodes.it/).
-    <br/>
-*   📫   Reach me at **marta_panc AT me.com**.
+I also contribute to [Waline](https://github.com/walinejs/waline), an open-source comment system.
 
+### Mostly working with
 
-<h2 align="center">🛠️ Tech Stack</h3>
+<img src="https://skillicons.dev/icons?i=typescript,react,nextjs,astro,nodejs,java,spring,python,fastapi,swift,postgres,aws,docker" alt="" />
 
+TypeScript · React · Next.js · Astro · Node.js · Java / Spring Boot · Python / FastAPI · Swift · PostgreSQL · AWS · Docker
 
-<h3>Frontend</h3>
-
-<img src="https://skillicons.dev/icons?i=typescript,javascript,react,angular,vue,nextjs,astro,vite,tailwind,mui&theme=dark"  alt="Frontend skills"/>
-
-<h3>Backend</h3>
-
-<img src="https://skillicons.dev/icons?i=nodejs,java,spring,kotlin,python,django,flask,fastapi,express,graphql&theme=dark"  alt="Backend skills"/>
-
-<h3>Databases</h3>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongo,sqlite&theme=dark"  alt="Database skills"/>
-
-<h3>Cloud Platforms</h3>
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,firebase,cloudflare,vercel,jenkins,heroku&theme=dark"  alt="Cloud platform skills"/>
-
-<h3>Tools</h3>
-
-<img src="https://skillicons.dev/icons?i=git,idea,vscode,sublime,grafana,sentry,docker,figma,notion,apple&theme=dark"  alt="Tools"/>
-
-<!--
-![My stats](https://github-readme-stats.vercel.app/api?username=martapanc\&show_icons=true)
--->
-
-<h2 align="center">💻 Featured Projects</h3>
-
-<!--
-[![Twitch Slack notifier](https://github-readme-stats.vercel.app/api/pin/?username=martapanc\&repo=Twitch-notifier)](https://github.com/martapanc/Twitch-notifier)
-[![My website](https://github-readme-stats.vercel.app/api/pin/?username=martapanc\&repo=martacodes.it)](https://github.com/martapanc/martacodes.it)
-[![Weather Forecast Dashboard](https://github-readme-stats.vercel.app/api/pin/?username=martapanc\&repo=React-Weather-Dashboard)](https://github.com/martapanc/React-Weather-Dashboard)
-[![Italian Fiscal Code App](https://github-readme-stats.vercel.app/api/pin/?username=martapanc\&repo=ItalianFiscalCodeCalculatorApp)](https://github.com/martapanc/ItalianFiscalCodeCalculatorApp)
--->
-
-<a href="https://github.com/martapanc/language-transfer-companion" target="_blank"><img src="https://img.shields.io/badge/language transfer companion-dedede?style=for-the-badge&logoColor=white" alt="language-transfer-companion" /></a>&nbsp;
-<a href="https://github.com/martapanc/astro-rift" target="_blank"><img src="https://img.shields.io/badge/astrorift blog template-FE8227?style=for-the-badge&logoColor=white" alt="astro-rift" /></a>&nbsp;
-<a href="https://github.com/martapanc/martacodes.it" target="_blank"><img src="https://img.shields.io/badge/My Website-1651C0?style=for-the-badge&logoColor=white" alt="My Website" /></a>&nbsp;
-<a href="https://github.com/martapanc/things.martacodes.it-astro" target="_blank"><img src="https://img.shields.io/badge/My Blog / Digital Garden-1787F3?style=for-the-badge&logoColor=white" alt="things.martacodes.it" /></a>&nbsp;
-<a href="https://github.com/martapanc/Advent-of-Code" target="_blank"><img src="https://img.shields.io/badge/⭐️ Advent of Code-009900?style=for-the-badge&logoColor=white" alt="Advent of Code" /></a>&nbsp;
-<a href="https://github.com/martapanc/Linkedin-job-filter" target="_blank"><img src="https://img.shields.io/badge/LinkedIn job filter (Chrome extension) -0967C2?style=for-the-badge&logoColor=white" alt="Linkedin job filter" /></a>&nbsp;
-<a href="https://github.com/martapanc/React-Weather-Dashboard" target="_blank"><img src="https://img.shields.io/badge/React Weather Dashboard-162485?style=for-the-badge&logoColor=white" alt="React Weather Dashboard" /></a>&nbsp;
-<a href="https://github.com/martapanc/Twitch-notifier" target="_blank"><img src="https://img.shields.io/badge/Twitch to Slack Notifier-9247FF?style=for-the-badge&logoColor=white" alt="Twitch to Slack notifier" /></a>&nbsp; 
-<a href="https://github.com/martapanc/littlelink-react" target="_blank"><img src="https://img.shields.io/badge/Littlelink Astro-F4A610?style=for-the-badge&logoColor=white" alt="Littlelink Astro" /></a>&nbsp;
-<a href="https://github.com/martapanc/ItalianFiscalCodeCalculatorApp" target="_blank"><img src="https://img.shields.io/badge/Italian Fiscal Code Calculator App-A0C036?style=for-the-badge&logoColor=white" alt="ItalianFiscalCodeCalculatorApp" /></a>&nbsp;
-
-
+🌐 Italian, English, German, plus some French, Spanish and Catalan
